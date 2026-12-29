@@ -48,4 +48,4 @@ From Fredericton, disability-led. No one left behind.
 
 ## Play it
 
-CERN Positive Collision Game: collide azure and amber houses inside the golden detector, both sides gain light, anchor home keeps identity safe, consent gate blocks with no gain and no loss. Built with Muse. Public game link added after sharing is enabled.
+CERN Positive Collision Game: collide azure and amber houses inside the golden detector, both sides gain light, anchor home keeps identity safe, consent gate blocks with no gain and no loss. Built with Muse. Play: https://muse.ai/s/cern-positive-collision-game-qb6xy16rlxm6xe/dyXdew8YLoVEP-HH5hDwjMOT2d6aqUuLMTjhr9rEXhs
