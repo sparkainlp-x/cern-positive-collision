@@ -1,0 +1,7 @@
+{
+  "title": "CERN Positive Collision",
+  "description": "Classical toy simulation of positive-sum membrane collisions with identity and consent gates. CERN is a metaphor only; no claim about CERN, particle physics, or nature. Synthetic data, breaks kept, zero external replication.",
+  "creators": [{"name": "Brisson, Jean-Francois", "affiliation": "Spark AI NLP"}],
+  "license": "AGPL-3.0-only",
+  "keywords": ["classical toy", "positive-sum", "identity", "consent gate", "membrane"]
+}

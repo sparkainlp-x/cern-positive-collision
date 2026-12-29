@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: "CERN Positive Collision"
+message: "Classical toy simulation; CERN is a metaphor only. No physics claim."
+authors:
+  - family-names: "Brisson"
+    given-names: "Jean-Francois"
+    affiliation: "Spark AI NLP"
+license: AGPL-3.0-only
